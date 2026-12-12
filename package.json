@@ -1,7 +1,7 @@
 {
   "name": "domheal",
   "version": "0.1.0",
-  "description": "DomHeal — Sub-80ms local self-healing DOM selector and intent matcher for Playwright/E2E tests",
+  "description": "DomHeal \u2014 Sub-80ms local self-healing DOM selector and intent matcher for Playwright/E2E tests",
   "type": "module",
   "main": "./src/index.ts",
   "scripts": {
@@ -18,7 +18,7 @@
     "qa-automation"
   ],
   "author": "Amit Gupta",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "engines": {
     "node": ">=22.0.0"
   },
