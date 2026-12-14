@@ -1,12 +1,32 @@
 {
   "name": "domheal",
   "version": "0.1.0",
-  "description": "DomHeal \u2014 Sub-80ms local self-healing DOM selector and intent matcher for Playwright/E2E tests",
+  "description": "DomHeal — Sub-80ms local self-healing DOM selector and intent matcher for Playwright/E2E tests",
   "type": "module",
   "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "SECURITY.md",
+    "ARCHITECTURE.md"
+  ],
+  "homepage": "https://github.com/yoursamitgupta/domheal#readme",
+  "bugs": {
+    "url": "https://github.com/yoursamitgupta/domheal/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yoursamitgupta/domheal.git"
+  },
   "scripts": {
     "test": "node --test test/suite.test.ts",
-    "benchmark": "node scripts/benchmark.ts"
+    "benchmark": "node scripts/benchmark.ts",
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "playwright",
@@ -17,12 +37,15 @@
     "system-1",
     "qa-automation"
   ],
-  "author": "Amit Gupta",
+  "author": "Amit Kumar Gupta",
   "license": "Apache-2.0",
   "engines": {
     "node": ">=22.0.0"
   },
   "optionalDependencies": {
     "playwright": "^1.48.0"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
